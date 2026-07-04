@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Audiophile - Shop</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="nav-container">
+      <button id="menuBtn" class="menu-btn">
+        <img src="https://raw.githubusercontent.com/lomsadze123/audiophile-ecommerce-website/master/src/icons/icon-hamburger.svg" alt="menu" class="menu-icon">
+      </button>
+
+      <a href="index.html">
+        <img src="https://raw.githubusercontent.com/lomsadze123/audiophile-ecommerce-website/master/src/icons/logo.svg" alt="audiophile logo" class="logo-img">
+      </a>
+
+      <nav id="navMenu" class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="products.html?category=headphones" class="nav-link">Headphones</a>
+        <a href="products.html?category=speakers" class="nav-link">Speakers</a>
+        <a href="products.html?category=earphones" class="nav-link">Earphones</a>
+      </nav>
+
+      <a href="cart.html" class="cart-link">
+        <img src="https://raw.githubusercontent.com/lomsadze123/audiophile-ecommerce-website/master/src/icons/icon-cart.svg" alt="cart" class="cart-icon">
+        <span id="cartCount" class="cart-count">0</span>
+      </a>
+    </div>
+  </header>
+
+  <h1 class="page-banner">Shop</h1>
+
+
+  <div class="filter-bar">
+    <button id="filterAll" class="filter-btn filter-btn-active">All</button>
+    <button id="filterHeadphones" class="filter-btn">Headphones</button>
+    <button id="filterSpeakers" class="filter-btn">Speakers</button>
+    <button id="filterEarphones" class="filter-btn">Earphones</button>
+  </div>
+
+  <div id="productList" class="product-list"></div>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <img src="https://raw.githubusercontent.com/lomsadze123/audiophile-ecommerce-website/master/src/icons/logo.svg" alt="audiophile logo" class="footer-logo">
+      <p class="footer-text">
+        2 Kaciani gundi simon, Uberavs gijivit, 12345, Georgia
+      </p>
+
+      <div class="footer-bottom">
+        <nav class="footer-nav">
+          <a href="index.html" class="footer-link">Home</a>
+          <a href="products.html?category=headphones" class="footer-link">Headphones</a>
+          <a href="products.html?category=speakers" class="footer-link">Speakers</a>
+          <a href="products.html?category=earphones" class="footer-link">Earphones</a>
+        </nav>
+
+        <div class="footer-socials">
+          <a href="#"><img src="https://raw.githubusercontent.com/lomsadze123/audiophile-ecommerce-website/master/src/icons/icon-facebook.svg" alt="facebook" class="social-icon"></a>
+          <a href="#"><img src="https://raw.githubusercontent.com/lomsadze123/audiophile-ecommerce-website/master/src/icons/icon-twitter.svg" alt="twitter" class="social-icon"></a>
+          <a href="#"><img src="https://raw.githubusercontent.com/lomsadze123/audiophile-ecommerce-website/master/src/icons/icon-instagram.svg" alt="instagram" class="social-icon"></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
